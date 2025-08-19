@@ -1,0 +1,53 @@
+import java.util.*;
+public class array {
+    public static void main(){
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Welcome to CMR Restuarant");
+        System.out.println("Enter your name: ");
+        String name = sc.nextLine();
+        System.out.println("Hey "+name+"what do u like to have");
+        System.out.println("1.Dal fry - 40");
+        System.out.println("2.Paneer butter masala - 100");
+        System.out.println("3.Chicken curry - 120");
+        System.out.println("4.fish fry - 100");
+        System.out.println("5.tomamto curry - 30");
+        System.out.println("select from the menu");
+        int item = sc.nextInt();
+        System.out.println("enter quantity");
+        int quan = sc.nextInt();
+        int cost;
+        switch(item){
+            case 1:
+                cost = 40*quan;
+             System.out.println("you selected dal fry pay "+cost);
+             break;
+             case 2:
+                cost = 100*quan;
+                System.out.println("you selected Paneer "+cost);
+             break;
+             case 3:
+                cost = 120*quan;
+                System.out.println("you selected Chicken curry "+cost);
+             break;
+             case 4:
+                cost = 100*quan;
+                System.out.println("you selected fish fry "+cost);
+             break;
+             case 5:
+                cost = 30*quan;
+                System.out.println("you selected Chicken curry "+cost);
+             break;
+             default:
+                 cost = 0;
+                 System.out.print("Invalid");
+                 break;
+        }
+        int bill = sc.nextInt();
+        if(bill==cost){
+		System.out.println("order placed please kindly wait");
+	}
+	else{
+		System.out.println("invalid inout");
+	}
+}
+}
